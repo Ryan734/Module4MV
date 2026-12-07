@@ -1,0 +1,25 @@
+=== PREPROCESSING VERIFICATION ===
+
+Training shape: (7000, 6)
+Validation shape: (1500, 6)
+
+Original feature names:
+['Type', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]']
+
+Transformed feature names:
+['numeric__Air temperature [K]', 'numeric__Process temperature [K]', 'numeric__Rotational speed [rpm]', 'numeric__Torque [Nm]', 'numeric__Tool wear [min]', 'category__Type_H', 'category__Type_L', 'category__Type_M']
+
+Transformed validation shape:
+(1500, 8)
+
+Missing values in original dataset:
+0
+
+=== NUMERIC MEDIANS LEARNED FROM TRAINING ===
+[ 300.1  310.1 1502.    40.2  107. ]
+
+=== DEFENSIVE IMPUTATION TEST ===
+Synthetic missing torque handled successfully.
+Transformed sample shape: (1, 8)
+
+=== STEP 5 COMPLETE ===

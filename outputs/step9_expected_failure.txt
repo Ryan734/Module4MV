@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.4, pytest-9.2.0, pluggy-1.7.0 -- /Users/ryanchidwick/Multiverse Module 4 Project AI/Coding Module 4/starter_project/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/ryanchidwick/Multiverse Module 4 Project AI/Coding Module 4/starter_project
+collecting ... collected 1 item
+
+tests/test_step9_extra.py::test_duplicate_udi_rejected FAILED            [100%]
+
+=================================== FAILURES ===================================
+_________________________ test_duplicate_udi_rejected __________________________
+
+    def test_duplicate_udi_rejected():
+        bad = example_csv_frame()
+        bad.loc[1, "UDI"] = bad.loc[0, "UDI"]
+>       with pytest.raises(ValueError, match="Duplicated UDI"):
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_step9_extra.py:45: Failed
+=========================== short test summary info ============================
+FAILED tests/test_step9_extra.py::test_duplicate_udi_rejected - Failed: DID N...
+============================== 1 failed in 1.70s ===============================

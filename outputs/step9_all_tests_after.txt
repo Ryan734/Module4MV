@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.4, pytest-9.2.0, pluggy-1.7.0 -- /Users/ryanchidwick/Multiverse Module 4 Project AI/Coding Module 4/starter_project/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/ryanchidwick/Multiverse Module 4 Project AI/Coding Module 4/starter_project
+collecting ... collected 15 items
+
+tests/test_schema.py::test_valid_prediction_schema PASSED                [  6%]
+tests/test_schema.py::test_rejects_bad_input[change0] PASSED             [ 13%]
+tests/test_schema.py::test_rejects_bad_input[change1] PASSED             [ 20%]
+tests/test_schema.py::test_rejects_bad_input[change2] PASSED             [ 26%]
+tests/test_schema.py::test_rejects_bad_input[change3] PASSED             [ 33%]
+tests/test_schema.py::test_rejects_bad_input[change4] PASSED             [ 40%]
+tests/test_schema.py::test_missing_feature_rejected PASSED               [ 46%]
+tests/test_schema.py::test_no_leakage_features_selected PASSED           [ 53%]
+tests/test_schema.py::test_metric_counts_hand_check PASSED               [ 60%]
+tests/test_step9_extra.py::test_training_rejects_required_column_missing[Machine failure] PASSED [ 66%]
+tests/test_step9_extra.py::test_training_rejects_required_column_missing[Torque [Nm]] PASSED [ 73%]
+tests/test_step9_extra.py::test_duplicate_udi_rejected PASSED            [ 80%]
+tests/test_step9_extra.py::test_celsius_input_rejected_in_kelvin_field PASSED [ 86%]
+tests/test_step9_extra.py::test_pipeline_imputes_missing_numeric_value_using_training_median PASSED [ 93%]
+tests/test_step9_extra.py::test_saved_model_uses_feature_order_and_repeats_score PASSED [100%]
+
+============================== 15 passed in 1.85s ==============================

@@ -1,0 +1,3 @@
+usage: predict.py [-h] --type {L,M,H} --air AIR --process PROCESS --speed
+                  SPEED --torque TORQUE --wear WEAR
+predict.py: error: argument --type: invalid choice: 'Z' (choose from 'L', 'M', 'H')

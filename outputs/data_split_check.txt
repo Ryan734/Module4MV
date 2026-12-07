@@ -1,0 +1,28 @@
+=== DATASET SPLIT SIZES ===
+Training observations: 7000
+Validation observations: 1500
+Testing observations: 1500
+
+=== MACHINE FAILURE COUNTS ===
+
+Training:
+No failure: 6763
+Failure: 237
+Failure percentage: 3.39
+
+Validation:
+No failure: 1449
+Failure: 51
+Failure percentage: 3.4
+
+Testing:
+No failure: 1449
+Failure: 51
+Failure percentage: 3.4
+
+=== SPLIT VERIFICATION ===
+PASS: No overlapping observations.
+PASS: All original observations accounted for.
+PASS: Failures represented in all three datasets.
+
+=== STEP 6 COMPLETE ===

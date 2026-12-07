@@ -1,0 +1,29 @@
+=== APPROVED INPUT FEATURES ===
+['Type', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]']
+
+=== INPUT DATASET SHAPE ===
+(10000, 6)
+
+=== TARGET SHAPE ===
+(10000,)
+
+=== FIRST FIVE INPUT ROWS ===
+  Type  Air temperature [K]  ...  Torque [Nm]  Tool wear [min]
+0    M                298.1  ...         42.8                0
+1    L                298.2  ...         46.3                3
+2    L                298.1  ...         49.4                5
+3    L                298.2  ...         39.5                7
+4    L                298.2  ...         40.0                9
+
+[5 rows x 6 columns]
+
+=== TARGET DISTRIBUTION ===
+Machine failure
+0    9661
+1     339
+Name: count, dtype: int64
+
+=== LEAKAGE VERIFICATION ===
+PASS: No forbidden columns found.
+
+=== STEP 4 COMPLETE ===
