@@ -37,6 +37,6 @@ The saved model at `models/ai4i_model.joblib` is loaded only from your own trust
 
 ## Non-negotiable limitations
 
-Synthetic target marks failure at the observation, not a future horizon. Random split may overestimate deployment performance because generated operating sequences/rules can be correlated. Do not claim real-world downtime reduction. Document and reproduce experimental evidence in your own environment before submitting an assessment.
+Synthetic target marks failure at the observation, not a future horizon. Random split may overestimate deployment performance because generated operating sequences/rules can be correlated.
 
 Dataset: UCI Machine Learning Repository (2020), AI4I 2020 Predictive Maintenance Dataset, https://doi.org/10.24432/C5HS5C, CC BY 4.0.
